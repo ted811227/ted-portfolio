@@ -317,3 +317,15 @@ body:has(.preview[open]) { overflow: hidden; }
 
 /* 12/15 Ted 1775：手機與電腦的 Ted 劉都小一半 */
 .hero-name.title-art img { display: block; width: 50%; margin-inline: auto; }
+
+/* 12/15 Ted 1779：字的高度對齊（圖檔字已裁齊，圖高＝字高） */
+:root { --name-h: calc((100vw - 2 * var(--edge)) * .5 * 231 / 820); }
+@media (min-width: 768px) { :root { --name-h: calc((100vw - 2 * var(--edge)) * .5 * 356 / 2560); } }
+/* 1. 設計作品＝Ted 劉同高 */
+.work-title.title-art img { display: block; width: auto; max-width: 100%; height: calc(var(--name-h) * .8); margin-inline: auto; }
+/* 2. 有網站或遊戲的點子？每行字高＝關於我那段字高（圖每行佔圖高 0.442、內文字墨高約字級 0.946） */
+.contact h2.title-art { width: auto; }
+.contact h2.title-art img { display: block; width: auto; max-width: 100%; height: calc(clamp(27px, 3.45vw, 52px) * 2.14); margin-inline: auto; }
+/* 3. 聯絡我＝Ted 劉同高（這個字型字墨高約字級 0.93） */
+.contact-display { font-size: calc(var(--name-h) * .8 / .93); }
+/* 12/15 Ted 1784：設計作品、聯絡我再小（Ted 1788 改成小五分之一＝名字高的 0.8） */
