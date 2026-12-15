@@ -309,3 +309,11 @@ body:has(.preview[open]) { overflow: hidden; }
 @media (min-width: 768px) {
   .hero-name.title-art img { max-height: 226px; }
 }
+
+/* 12/15 Ted 1770：回到他線上那版，只把手機版首屏白光往上移到 Ted 劉中間 */
+@media (max-width: 767px) {
+  .hero-glow { --hy: 18%; }
+}
+
+/* 12/15 Ted 1775：手機與電腦的 Ted 劉都小一半 */
+.hero-name.title-art img { display: block; width: 50%; margin-inline: auto; }
