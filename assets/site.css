@@ -179,7 +179,7 @@ em { font-style: normal; }
 }
 .to-top:hover span { transform: translateY(-4px); background: var(--paper); color: var(--ink); }
 .contact-display {
-  font-size: clamp(65px, 12vw, 164px); font-weight: 850; line-height: 1; letter-spacing: -.03em; padding-right: .03em;
+  font-size: clamp(33px, 6vw, 82px); font-weight: 850; line-height: 1; letter-spacing: -.03em; padding-right: .03em;
   white-space: nowrap; color: #e2e2df; opacity: .87;
 }
 .contact-display em { margin-left: .04em; }
